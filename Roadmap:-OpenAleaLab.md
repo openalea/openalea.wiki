@@ -27,10 +27,10 @@ Development focus for OpenAleaLab 1.0:
 - (H,1) Debian packages & pip installer ([install issues](https://github.com/openalea/openalea/issues?labels=installation&state=open)) 
 
 ### PySide
-- Finish PySide migration for pure python packages
+- Finish PySide migration for pure python packages ([Qt issues](https://github.com/openalea/openalea/issues?labels=qt&state=open))
 
 ### Visualea
- - Improve visualea integration in OpenAleaLab (drag and drop, run/step, save, add package, ...)
+ - Improve visualea integration in OpenAleaLab ([visualea issues](https://github.com/openalea/openalea/issues?labels=visualea&state=open), drag and drop, run/step, save, add package, ...)
 
 ### Git Migration
 - (H,1) Finish git migration. Priority LPy, PlantGL (See Issue [#2](https://github.com/openalea/openalea/issues/2))
