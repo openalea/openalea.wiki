@@ -9,6 +9,10 @@ Development focus for OpenAleaLab 1.0:
 - Work on software architecture to have simple yet extensible and modular system.
 - Define project management strategy and a complete workflow (git, workflow, documentation edition and publication, simplified installation, website management, etc.).
 
+### Architecture ([issues](https://github.com/openalea/openalea/issues?labels=architecture&state=open))
+- spec for service: naming convention and how to call/reach its. Adapt all services to new spec
+- spec for serializer and savers (see [#104](https://github.com/openalea/openalea/pull/104))
+
 ### Project ([issues](https://github.com/openalea/openalea/issues?labels=project&state=open))
 - (H,1) Edit and create a project 
 
@@ -30,7 +34,10 @@ Development focus for OpenAleaLab 1.0:
 - Finish PySide migration for pure python packages
 
 ### Visualea ([issues](https://github.com/openalea/openalea/issues?labels=visualea&state=open))
- - Improve visualea integration in OpenAleaLab (drag and drop, run/step, save, add package, ...)
+- Improve visualea integration in OpenAleaLab (drag and drop, run/step, save, add package, ...)
+
+### Documentation
+- Document all entry points with samples to explain how to create and register a plugin
 
 ### Git Migration
 - (H,1) Finish git migration. Priority LPy, PlantGL (See Issue [#2](https://github.com/openalea/openalea/issues/2))
