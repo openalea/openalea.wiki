@@ -1,7 +1,7 @@
 This document describes the goals, vision and direction of the OpenAleaLab application.
 
-## Release 1.0, October 15, 2015
 
+#Roadmap
 Development focus for OpenAleaLab 1.0:
 
 - Work on the client application for good user experience to non computer scientist.
