@@ -45,13 +45,11 @@ Development focus for OpenAleaLab 1.0:
 ## Roadmap CG
 
 Legend
-*** blocking
 
-**  urgent but non blocking
-
-*   important
-
-    (no star: todo whenever there is time)
+* '***' blocking
+* '**'  urgent but non blocking
+* '*'   important
+* 'no star' todo whenever there is time
 
 Gestion de fichiers et barre d'outil
   - [ ] * new file ne marche pas comme on s’y attend (en particulier new file dans le menu ne fait rien). Les types de        fichiers classiques ne sont pas proposés
