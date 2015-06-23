@@ -50,8 +50,8 @@ Gestion de fichiers et barre d'outil
   - [ ] Quand on importe un fichier dans model le fichier initial est dupliqué dans les onglets
 
 Editeur de texte
-  - [ ] matching parenthèses
-  - [ ] complétion auto
+  - [X] matching parenthèses
+  - [X] complétion auto
 
 Execution des modèles
   - [ ] Definition de fonction dans un model python (ne marche pas ?)
