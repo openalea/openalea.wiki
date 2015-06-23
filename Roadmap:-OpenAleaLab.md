@@ -46,8 +46,11 @@ Development focus for OpenAleaLab 1.0:
 
 Legend
 *** blocking
+
 **  urgent but non blocking
+
 *   important
+
     (no star: todo whenever there is time)
 
 Gestion de fichiers et barre d'outil
