@@ -1,6 +1,6 @@
 This document describes the goals, vision and direction of the OpenAleaLab application.
 
-[Roadmap Christophe Godin](roadmap:cg)
+  - [[roadmap:cg]]
 
 #Tasks
 Development focus for OpenAleaLab 1.0:
