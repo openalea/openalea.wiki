@@ -17,6 +17,7 @@ Goal: create a first prototype to demonstrates tissue capabilities (TissueLab)
   - intégration de l'exécution de dataflow: role de run ? init ? step ? animate ? choice of evaluator
   - imaging algorithm nodes
   - node to select plugin ex: image_filtering(combobox["gaussian_smoothing"], ...)
+  - bug when saved
 
 ### Imaging
   - linear filters
@@ -28,6 +29,7 @@ Goal: create a first prototype to demonstrates tissue capabilities (TissueLab)
   - finish VTK6 compat
   - bugfix: segmentation editor
   - new feature: info on selected cell like volume and id
+  - reset view button (XY, XZ, ...)
 
 ### Project
   - bugfix: newfile, case project not saved (after new project)
