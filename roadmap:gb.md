@@ -13,7 +13,7 @@ Goal: create a first prototype to demonstrates tissue capabilities (TissueLab)
 
 ### Visualea (full integration):
   - common visualea features: create package, node, reload packages, ...
-  - drag and drop project => dataflow (data, model, ...)
+  - drag and drop project => dataflow (data, model, world, ...)
   - intégration de l'exécution de dataflow: role de run ? init ? step ? animate ? choice of evaluator
   - imaging algorithm nodes
   - node to select plugin ex: image_filtering(combobox["gaussian_smoothing"], ...)
