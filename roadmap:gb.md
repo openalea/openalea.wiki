@@ -11,6 +11,11 @@ Goal: create a first prototype to demonstrates tissue capabilities (TissueLab)
 
 ## Tasks
 
+
+### Installation
+  - create ubuntu packages for openalea + labs + mars-alt
+  - evaluate conda
+
 ### Visualea (full integration):
   - common visualea features: create package, node, reload packages, ...
   - drag and drop project => dataflow (data, model, world, ...)
