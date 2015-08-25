@@ -37,7 +37,7 @@ Goal: create a first prototype to demonstrates tissue capabilities (TissueLab)
   - reset view button (XY, XZ, ...)
 
 ### Project
-  - bugfix: newfile, case project not saved (after new project)
+  - [OK] bugfix: newfile, case project not saved (after new project)
   - manage ns, startup and libs correctly
   - [opt] save standalone script (just add world, project, ... imports)
 
@@ -51,10 +51,10 @@ Goal: create a first prototype to demonstrates tissue capabilities (TissueLab)
   - Rewrite totally preferences
 
 ### User-friendlyness
-  - rewrite project selector
+  - [OK] rewrite project selector
   - fix shortcuts
-  - add toolbars to replace/extend contextual menu
-  - shorter icon for contextual menu
+  - [OK] add toolbars to replace/extend contextual menu
+  - [OK] shorter icon for contextual menu
   - world control: direct access to object visibility, del object
   - deactivate useless applets (world browser, ...)
 
