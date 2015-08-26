@@ -7,16 +7,16 @@ Legend
 * 'no star' todo whenever there is time
 
 Gestion de fichiers et barre d'outil
-  - [ ] * new file ne marche pas comme on s’y attend (en particulier new file dans le menu ne fait rien). Les types de        fichiers classiques ne sont pas proposés
-  - [ ] * barres d’outils à redesigner (séparer en particulier les catégories de boutons)
-  - [ ] ** Quand on importe un fichier dans model le fichier initial est dupliqué dans les onglets
+  - [X] * new file ne marche pas comme on s’y attend (en particulier new file dans le menu ne fait rien). Les types de        fichiers classiques ne sont pas proposés
+  - [X] * barres d’outils à redesigner (séparer en particulier les catégories de boutons)
+  - [X] ** Quand on importe un fichier dans model le fichier initial est dupliqué dans les onglets
 
 Editeur de texte
   - [X] ** matching parenthèses
   - [X] ** complétion auto
 
 Execution des modèles
-  - [ ] *** Definition de fonction dans un model python (ne marche pas ?)
+  - [X] *** Definition de fonction dans un model python (ne marche pas ?)
 
 Figures matplotlib
   - [ ] *** Numéros des figures matplotlib dans les applets: faire un contrôle plus robuste
@@ -30,7 +30,7 @@ Explorateur de projet
 
 Démarrage
   - [ ] ** Au démarrage d’un projet, il faut télécharger les fichiers qui étaient ouverts la fois d’avant. Par défaut il faudrait avoir la notion de fichier main (correspondant au run sur le projet) qui devrait être chargé
-  - [ ] * Enlever le “fichier" sur les types de modèles qui est ouvert par défaut et qui permet de choisir un type de modèle
+  - [X] * Enlever le “fichier" sur les types de modèles qui est ouvert par défaut et qui permet de choisir un type de modèle
   - [ ] ** Erreurs ds le log au launch de OALab à supprimer
 
 Preferences
