@@ -6,6 +6,6 @@ This wiki contains:
 
 * OpenAlea roadmaps and development plans:
   - [Roadmap for OpenAleaLab](wiki/Roadmap:-OpenAleaLab)
-  - [Conding Sprints 2015](wiki/sprints)
+  - [Coding Sprints 2015](wiki/sprints)
 
 * [OpenAleaLab services](wiki/services)
