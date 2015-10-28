@@ -9,3 +9,5 @@ This wiki contains:
   - [Coding Sprints 2015](wiki/sprints)
 
 * [OpenAleaLab services](wiki/services)
+* [Installation](wiki/install)
+
