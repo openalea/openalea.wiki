@@ -3,7 +3,8 @@ Find a human readable way to specify resource access in Openalea both for data, 
 
 I think it's a good idea to keep it close to classic URI/URL definitions, i.e. make the split by urlparse.urlsplit relevant.
 
-https://en.wikipedia.org/wiki/Dereferenceable_Uniform_Resource_Identifier
+* https://en.wikipedia.org/wiki/Dereferenceable_Uniform_Resource_Identifier
+* http://www.w3.org/TR/cooluris/
 
 # Others
 Other workflows don't really tackle this issue:
