@@ -7,15 +7,21 @@ uri decomposition:
   - workflow
   - workflow_node
   - ...
-* netloc: pkg@env:pkg_name if using python search mechanism (@env optional)
-           user@domain:port if using rest api
-           none if using local path
-* path: replace "/" with "." for python search mechanism
-         path to file containing resource
+
+* netloc:
+  - pkg@env:pkg_name if using python search mechanism (@env optional)
+  - user@domain:port if using rest api
+  - none if using local path
+
+* path:
+  - replace "/" with "." for python search mechanism
+  - path to file containing resource
+
 * query: used to specify version?
-          ?version_min=
-          ?version_max=
-          ?version=
+  - ?version_min=
+  - ?version_max=
+  - ?version=
+
 * fragment: local object definition inside file pointed by path
 
 netloc pkg:pkgname allow to use python package traversal method to find resource
