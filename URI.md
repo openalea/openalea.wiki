@@ -10,6 +10,7 @@ Other workflows don't really tackle this issue:
 * vistrail: all components are installed in a given directory
 * galaxy: associate a uuid to each element of a workflow and each workflow, how is dereferencing done?
 * Apache Taverna language: [Sculf2](https://taverna.incubator.apache.org/documentation/scufl2)
+* [Wf4Ever](http://www.wf4ever-project.org/) : European project for WF specification as Research Object
 
 # Proposition
 uri decomposition:
