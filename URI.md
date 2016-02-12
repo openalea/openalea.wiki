@@ -98,3 +98,5 @@ netloc pkg:pkgname allow to use python package traversal method to find resource
 * py:/package/module#func_name:
   - point to a locally installed python package if it exists
   - relies on reference list of providers to disambiguitate the URL
+* no scheme /pth/file.ext is equivalent to file:/pth/file.ext
+
