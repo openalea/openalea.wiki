@@ -9,6 +9,7 @@ https://en.wikipedia.org/wiki/Dereferenceable_Uniform_Resource_Identifier
 Other workflows don't really tackle this issue:
 * vistrail: all components are installed in a given directory
 * galaxy: associate a uuid to each element of a workflow and each workflow, how is dereferencing done?
+* Apache Taverna language: [Sculf2](https://taverna.incubator.apache.org/documentation/scufl2)
 
 # Proposition
 uri decomposition:
