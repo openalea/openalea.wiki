@@ -1,3 +1,15 @@
+# Background
+Find a human readable way to specify resource access in Openalea both for data, node definitions and inside node definitions. This URI must allow univoque access both locally and remotely for non installed components definition and database query.
+
+I think it's a good idea to keep it close to classic URI/URL definitions, i.e. make the split by urlparse.urlsplit relevant.
+
+https://en.wikipedia.org/wiki/Dereferenceable_Uniform_Resource_Identifier
+
+# Others
+Other workflows don't really tackle this issue:
+* vistrail: all components are installed in a given directory
+* galaxy: associate a uuid to each element of a workflow and each workflow, how is dereferencing done?
+
 # Proposition
 uri decomposition:
 * scheme: a kind of mimetype
