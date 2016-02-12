@@ -15,13 +15,18 @@ Other workflows don't really tackle this issue:
 
 # Proposition
 uri decomposition:
-* scheme: a kind of mimetype
+* scheme: a kind of mimetype (deprecated)
   - file
   - data
   - func
   - workflow
   - workflow_node
   - ...
+* scheme:
+  - http: global absolute URI using REST format to point to a given resource
+  - py: local URI using python walk mecanism to search installed packages (i.e. change "/" by "." in the path)
+  - file: local path to a resource using classical directories traversal
+
 
 * netloc:
   - pkg@env:pkg_name if using python search mechanism (@env optional)
