@@ -85,4 +85,11 @@ netloc pkg:pkgname allow to use python package traversal method to find resource
 * url?version_max="smth" will point to url?version=version_max
 * url without version query will point to url?version=HEAD
 
-
+## Scheme
+* http://provider.com/package/module#func_name is the reference URI
+* py://provider.com/package/module#func_name:
+  - point to a locally installed python package if it exists
+  - point to the http form if package doesn't exist
+* py:/package/module#func_name:
+  - point to a locally installed python package if it exists
+  - relies on reference list of providers to disambiguitate the URL
