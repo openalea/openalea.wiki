@@ -1,0 +1,51 @@
+# Proposition
+uri decomposition:
+* scheme: file, data, func, workflow, workflow_node, ...
+* netloc: pkg@env:pkg_name if using python search mechanism (@env optional)
+           user@domain:port if using rest api
+           none if using local path
+* path: replace "/" with "." for python search mechanism
+         path to file containing resource
+* query: used to specify version?
+          ?version_min=
+          ?version_max=
+          ?version=
+* fragment: local object definition inside file pointed by path
+
+netloc pkg:pkgname allow to use python package traversal method to find resource
+
+# Usecases
+* access to a file locally on a computer
+  * file:/path/subpath/file.ext
+
+* access to a function defined in a local file on a computer
+  * func:/path/subpath/file.py#func_name
+
+* access to a function defined in a python package installed in a local virtual env
+  remove @venv if system wide installation or irrelevant
+  * func://pkg@venv:package_name/subpackage/module#func_name installed locally
+
+* access to a node definition in a package
+  * workflow_node://pkg:package_name/subpackage/node_def.json#node_name
+
+* acces to a node definition on internet no need to install
+  package manager can try previous uri and default to this one if nothing installed
+  * http://seeweb.com/workflow_node/package/subpackage/node_def.json#node_name
+
+* access to workflow definition:
+  * workflow://pkg:package_name/sub/workflow_name.json
+
+* access to data file in python package:
+  * data://pkg:package_name/sub/data_file.ext
+
+* access to data piece inside data file in python package
+  * data://pkg:package_name/sub/data_file.ext#piece_name
+
+* access to data file by path
+  * data:/path/subpath/file.ext
+
+* access to remote data file
+  * data://www.provider.com/path/subpath/file.ext
+
+* access to function inside package at least from version 1.0
+  * func://pkg:package_name/subpkg/module?version_min=1.0#func_name
