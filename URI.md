@@ -76,3 +76,13 @@ netloc pkg:pkgname allow to use python package traversal method to find resource
 
 * access to function inside package at least from version 1.0
   * func://pkg:package_name/subpkg/module?version_min=1.0#func_name
+
+# Dereferencing
+
+## Version
+* url?version="smth" is the reference URI
+* url?version_min="smth" will point to url?version=HEAD
+* url?version_max="smth" will point to url?version=version_max
+* url without version query will point to url?version=HEAD
+
+
