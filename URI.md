@@ -1,6 +1,12 @@
 # Proposition
 uri decomposition:
-* scheme: file, data, func, workflow, workflow_node, ...
+* scheme: a kind of mimetype
+  - file
+  - data
+  - func
+  - workflow
+  - workflow_node
+  - ...
 * netloc: pkg@env:pkg_name if using python search mechanism (@env optional)
            user@domain:port if using rest api
            none if using local path
