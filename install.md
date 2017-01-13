@@ -10,8 +10,9 @@ OpenAlea depends on OpenAlea.Deploy and may depends on OpenAlea.SConsX:
 
 
 ## conda
-export LC_ALL=C.UTF-8
-exoprt LANG=C.UTF-8
+
+    export LC_ALL=C.UTF-8
+    exoprt LANG=C.UTF-8
 
 ### Install miniconda on Linux ([Miniconda install](http://conda.pydata.org/miniconda.html))
 
@@ -20,20 +21,20 @@ exoprt LANG=C.UTF-8
       && bash miniconda.sh -b -p $HOME/miniconda \
     && rm miniconda.sh
 
-export PATH="$HOME/miniconda/bin:$PATH"
+    export PATH="$HOME/miniconda/bin:$PATH"
 
 ### Update conda
-conda update -y python conda
+    conda update -y python conda
 
 ### Create an environment
-conda create -n openalea -y python
-source activate openalea
+    conda create -n openalea -y python
+    source activate openalea
 ### Install openalea
-conda install -y -c openalea openalea.sconsx openalea.visualea openalea.components
-conda install -y -c openalea vplants.plantgl openalea.mtg vplants.lpy pyqglviewer
+    conda install -y -c openalea openalea.sconsx openalea.visualea openalea.components
+    conda install -y -c openalea vplants.plantgl openalea.mtg vplants.lpy pyqglviewer
 
 ### Install Python packages and Caribu
-conda install -y -c r rpy2
-conda install -c conda-forge -y numpy scipy pandas matplotlib
-conda install -y -c openalea alinea.caribu
+    conda install -y -c r rpy2
+    conda install -c conda-forge -y numpy scipy pandas matplotlib
+    conda install -y -c openalea alinea.caribu
 
