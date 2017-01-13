@@ -32,7 +32,7 @@ source activate openalea
 conda install -y -c openalea openalea.sconsx openalea.visualea openalea.components
 conda install -y -c openalea vplants.plantgl openalea.mtg vplants.lpy pyqglviewer
 
-# Install Python packages and Caribu
+### Install Python packages and Caribu
 conda install -y -c r rpy2
 conda install -c conda-forge -y numpy scipy pandas matplotlib
 conda install -y -c openalea alinea.caribu
