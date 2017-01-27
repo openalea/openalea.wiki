@@ -1,5 +1,9 @@
 # Test cases pour TissueLab
 
+### Preliminary
+
+Install openalea + openalea_components + tissuelab + cellcomplex
+
 ## 1. Projet + Run
 
 * Lancer l'application
