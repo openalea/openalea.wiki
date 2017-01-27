@@ -10,4 +10,4 @@ This wiki contains:
 
 * [OpenAleaLab services](wiki/services)
 * [Experimental Installation (pip, conda)](wiki/install)
-
+* [Test Cases for TissueLab](wiki/Test-cases-for-OpenAleaLab---TissueLab)
