@@ -12,7 +12,7 @@ OpenAlea depends on OpenAlea.Deploy and may depends on OpenAlea.SConsX:
 ## conda
 
     export LC_ALL=C.UTF-8
-    exoprt LANG=C.UTF-8
+    export LANG=C.UTF-8
 
 ### Install miniconda on Linux ([Miniconda install](http://conda.pydata.org/miniconda.html))
 
