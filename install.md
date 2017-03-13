@@ -1,15 +1,6 @@
 # Installation
 
-## pip
-
-OpenAlea depends on OpenAlea.Deploy and may depends on OpenAlea.SConsX:
-
-`pip install --upgrade git+https://github.com/openalea/deploy#egg=OpenAlea.Deploy`
-
-`pip install --upgrade git+https://github.com/openalea/sconsx#egg=OpenAlea.SConsX`
-
-
-## conda
+## conda on Linux and Mac OS X
 
     export LC_ALL=C.UTF-8
     export LANG=C.UTF-8
@@ -18,6 +9,15 @@ OpenAlea depends on OpenAlea.Deploy and may depends on OpenAlea.SConsX:
 
     wget -O miniconda.sh \
       https://repo.continuum.io/miniconda/Miniconda2-latest-Linux-x86_64.sh \
+      && bash miniconda.sh -b -p $HOME/miniconda \
+    && rm miniconda.sh
+
+    export PATH="$HOME/miniconda/bin:$PATH"
+
+### Install miniconda on Mac ([Miniconda install](http://conda.pydata.org/miniconda.html))
+
+    curl https://repo.continuum.io/miniconda/Miniconda2-latest-MacOSX-x86_64.sh\
+      -o miniconda.sh \
       && bash miniconda.sh -b -p $HOME/miniconda \
     && rm miniconda.sh
 
