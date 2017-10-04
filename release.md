@@ -38,9 +38,11 @@ It depends on recipes that are either on channels (1st) openalea, (2nd) conda-fo
       1. Release (6 months): 
          - openalea-meta knows all its dependencies
          - Each packages have been tagged
+         - we define explicitly the version number for each package
          - Everything need to be tested together (integration tests)
          - All the packages are **downloaded** and **uploaded** on openalea channel
          - Use VersionClimber to found the good configuration
       2. Continuous deployment
-         - Either the package is uploaded on openalea (main) or on openalea (unstable)
+         - Taged versions are uploaded on openalea channel
+         - Other commits are deployed continuously on openalea/develop
           
