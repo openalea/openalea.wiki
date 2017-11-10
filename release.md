@@ -17,13 +17,14 @@ It depends on recipes that are either on channels (1st) openalea, (2nd) conda-fo
 ## Continuous Integration 
 
 ### Tools
-* Travis
-* AppVeyor
-* CircleCI
+* Travis (openalea/travis-ci.git)
+* AppVeyor (openalea/appveyor-ci.git)
 
 ### Steps
 
 ## Continuous Deployment
+
+
 
 ## Release
 
