@@ -27,7 +27,7 @@
     conda update -y python conda
 
 ### Create an environment
-    conda create -n openalea -y python
+    conda create -n openalea -y python=2.7
     source activate openalea
 ### Install openalea
     conda install -y -c openalea openalea.sconsx openalea.visualea openalea.components
