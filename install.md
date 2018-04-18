@@ -31,7 +31,7 @@
     source activate openalea
 ### Install openalea
     conda install -y -c openalea openalea.sconsx openalea.visualea openalea.components
-    conda install -y -c openalea vplants.plantgl openalea.mtg vplants.lpy pyqglviewer
+    conda install -y -c openalea openalea.plantgl openalea.mtg openalea.lpy pyqglviewer
 
 ### Install Python packages and Caribu
     conda install -y -c r rpy2
