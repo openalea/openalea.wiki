@@ -23,6 +23,12 @@
 
     export PATH="$HOME/miniconda/bin:$PATH"
 
+## conda on Windows
+
+[Conda Installation](https://conda.io/docs/user-guide/install/index.html). Follow instructions for Miniconda.
+
+[Conda Download](https://conda.io/miniconda.html). Use the Python 2.7 based installation.
+
 ### Update conda
     conda update -y python conda
 
