@@ -34,7 +34,9 @@
 
 ### Create an environment
     conda create -n openalea -y python=2.7
-    source activate openalea
+    source activate openalea # on Linux & Mac
+    activate openalea # on Windows
+
 ### Install openalea
     conda install -y -c openalea openalea.sconsx openalea.visualea openalea.components
     conda install -y -c openalea openalea.plantgl openalea.mtg openalea.lpy pyqglviewer
