@@ -33,8 +33,5 @@
     conda install -y -c openalea openalea.sconsx openalea.visualea openalea.components
     conda install -y -c openalea openalea.plantgl openalea.mtg openalea.lpy pyqglviewer
 
-### Install Python packages and Caribu
-    conda install -y -c r rpy2
-    conda install -c conda-forge -y numpy scipy pandas matplotlib
 
 
