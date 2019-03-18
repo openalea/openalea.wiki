@@ -38,7 +38,7 @@
     activate openalea # on Windows
 
 ### Install openalea
-    conda install -y -c openalea openalea.sconsx openalea.visualea openalea.components
+    conda install -y -c openalea openalea.sconsx openalea.visualea openalea.components openalea.oalab
     conda install -y -c openalea openalea.plantgl openalea.mtg openalea.lpy pyqglviewer
 
 
